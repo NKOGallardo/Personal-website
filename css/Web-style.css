@@ -843,13 +843,14 @@ cite {
 
 .card-img-wrap img {
   width: 100%;
+  filter: grayscale(0%);
   height: 100%;
   object-fit: cover;
   transition: filter 0.4s ease, transform 0.5s ease;
 }
 
 .project-card:hover .card-img-wrap img {
-  filter: grayscale(0%);
+  filter: grayscale(100%);
   transform: scale(1.03);
 }
 
@@ -869,7 +870,7 @@ details {
 .card-overlay {
   position: absolute;
   inset: 0;
-  background: var(--magenta);
+  background-color: rgba(184,249,89,0.6);
   color: #000;
   display: flex;
   align-items: center;
