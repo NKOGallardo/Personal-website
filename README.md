@@ -21,3 +21,4 @@
 
 ```diff
 + I don't just learn to code — I build with it.
++ and learn from my mistakes
