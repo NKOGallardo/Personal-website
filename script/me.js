@@ -211,3 +211,29 @@ if (form) {
     }, 2500);
   });
 }
+
+// ── LOAD MORE PROJECTS ───────────────────────
+const projectCards = document.querySelectorAll('.project-card');
+const loadMoreButton = document.querySelector('.load-more');
+const projectsPerClick = 3;
+let visibleProjectCount = projectsPerClick;
+
+if (loadMoreButton) {
+  projectCards.forEach((card, index) => {
+    if (index >= visibleProjectCount) {
+      card.classList.add('load-more-hidden');
+    }
+  });
+
+  loadMoreButton.hidden = projectCards.length <= visibleProjectCount;
+  loadMoreButton.addEventListener('click', () => {
+    const nextVisibleCount = Math.min(visibleProjectCount + projectsPerClick, projectCards.length);
+
+    for (let index = visibleProjectCount; index < nextVisibleCount; index++) {
+      projectCards[index].classList.remove('load-more-hidden');
+    }
+
+    visibleProjectCount = nextVisibleCount;
+    loadMoreButton.hidden = visibleProjectCount >= projectCards.length;
+  });
+}
