@@ -1,5 +1,5 @@
 <!-- 🔥 HEADER / HERO -->
-<h1 align="center">🚀 My Portfolio</h1>
+<h1 align="center"> My Portfolio</h1>
 <p align="center">
   <strong>Working hard every day.</strong>
 </p>
