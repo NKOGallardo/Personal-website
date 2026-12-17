@@ -21,6 +21,11 @@
 
     <meta name="theme-color" content="#0a0a0a">
     <link rel="stylesheet" href="css/Web-style.css">
+    <link rel="stylesheet" href="css/Antigravity.css">
+    <style>
+      .hero { position: relative; isolation: isolate; }
+      #hero-dots { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+    </style>
   </head>
   <body>
 
@@ -62,8 +67,9 @@
 
     <!-- ═══ HERO ═══ -->
     <section id="main" class="hero">
+      <div id="hero-dots" aria-hidden="true"></div>
+
       <div class="hero-eyebrow">
-        <span class="dot-green"></span>
         <span>Available for projects</span>
       </div>
 
@@ -456,6 +462,19 @@
     </div>
   </footer>
 
+  <script src="script/Antigravity.js"></script>
   <script src="script/me.js"></script>
+  <script>
+  createDotGrid(document.getElementById('hero-dots'), {
+    baseColor: '#b8f959',
+    activeColor: '#d4ff7a',
+    dotSize: 4,
+    gap: 18,
+    strength: 0.9,
+    shockRadius: 630,
+    opacity: 0.35,
+    fade: 0.5
+  });
+</script>
 </body>
 </html>
