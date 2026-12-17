@@ -210,6 +210,7 @@ header.scrolled {
   position: relative;
   overflow: hidden;
 }
+
 .hero::before {
   content: '';
   position: absolute;
@@ -255,15 +256,16 @@ header.scrolled {
 
 .hero-title .line {
   display: block;
-  animation: fadeUp 0.8s ease both;
+  font-size: 70%;
+  animation: fadeUp 2s ease both;
 }
 
-.hero-title .line:nth-child(2) { animation-delay: 0.1s; }
+.hero-title .line:nth-child(2) { animation-delay: 1s; }
 
 .hero-title .italic {
   font-family: var(--font-italic);
   font-style: italic;
-  font-size: clamp(4rem, 11vw, 10rem);
+  font-size: 40%;
   color: var(--green);
 }
 
