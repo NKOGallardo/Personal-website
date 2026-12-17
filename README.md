@@ -21,5 +21,5 @@
 
 ```diff
 + I don't just learn to code — I build with it.
-+ Fun websites
++ Interactive 
 + and learn from my mistakes
