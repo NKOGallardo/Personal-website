@@ -621,7 +621,16 @@ header.scrolled {
   border-radius: 14px;
   background: rgba(184,249,89,0.07);
   border: 1px solid rgba(184,249,89,0.18);
-  font-size: 1.5rem;
+}
+
+.ach-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .ach-title {
